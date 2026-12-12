@@ -12,7 +12,7 @@ jobs:
       contents: read
     steps:
       - name: Audit DNS requests
-        uses: cds-snc/dns-proxy-action@a443990a715058fa287b84058494b8da9d89f5fd # main
+        uses: cds-snc/dns-proxy-action@b2a7d62389896b4e34d46ff04aa970c370910b33 # main
         env:
           DNS_PROXY_FORWARDTOSENTINEL: "true"
           DNS_PROXY_LOGANALYTICSWORKSPACEID: ${{ secrets.LOG_ANALYTICS_WORKSPACE_ID }}
