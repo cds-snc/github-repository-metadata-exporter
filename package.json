@@ -24,7 +24,7 @@
   },
   "homepage": "https://github.com/cds-snc/github-repository-metadata-exporter#readme",
   "devDependencies": {
-    "@vercel/ncc": "0.45.0",
+    "@vercel/ncc": "0.45.1",
     "eslint": "9.39.5",
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-security": "^3.0.1",
